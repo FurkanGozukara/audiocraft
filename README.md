@@ -1,3 +1,69 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# AudioCraft by Meta: MusicGen and AudioGen on Your PC
+
+**Meta's AudioCraft library generates music with MusicGen and sound effects with AudioGen from a text prompt. SECourses has a Windows installer and a tutorial.**
+
+<a href="https://www.patreon.com/posts/84334460"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="AudioCraft Plus Auto Installer: MusicGen and AudioGen WebUI"></a>
+<a href="https://furkangozukara.com/apps/audiocraft-plus-auto-installer-musicgen-and-audiogen-webui/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=v-YpvPkhdO4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[AudioCraft Plus Auto Installer: MusicGen and AudioGen WebUI](https://www.patreon.com/posts/84334460)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft)
+
+AudioCraft is the audio generation library by Meta AI. It contains MusicGen for music, AudioGen for sound effects and the EnCodec audio codec, with the code to train them.
+
+The SECourses installer for Windows sets up the original AudioCraft or the extended AudioCraft Plus interface in its own environment. That post is from 2023; for new songs with vocals, SECourses now maintains the ACE-Step 1.5 XL app linked below.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=v-YpvPkhdO4"><img src="https://img.youtube.com/vi/v-YpvPkhdO4/maxresdefault.jpg" width="100%" alt="Make AI Music From a Text Prompt on Your PC: Meta&#x27;s MusicGen (AudioCraft) Full Tutorial, 2023"></a><br><a href="https://www.youtube.com/watch?v=v-YpvPkhdO4"><b>Make AI Music From a Text Prompt on Your PC: Meta&#x27;s MusicGen (AudioCraft) Full Tutorial, 2023</b></a><br><a href="https://furkangozukara.com/videos/make-ai-music-from-a-text-prompt-on-your-pc-meta-s-musicgen/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [AudioCraft Plus Auto Installer: MusicGen and AudioGen WebUI](https://furkangozukara.com/apps/audiocraft-plus-auto-installer-musicgen-and-audiogen-webui/): AudioCraft Plus is an all-in-one AudioCraft WebUI for MusicGen and AudioGen; this Windows auto installer sets up both it and the original AudioCraft.
+- [Local AI Music Generator: Full Songs With ACE-Step 1.5 XL](https://furkangozukara.com/guides/ai-music-generator-local/): Run ACE-Step 1.5 XL as a local AI music generator: install by GPU size, make and edit a 3-minute song, and see our RTX 5090 and capped 4 to 16 GB tests.
+- [AI Music & Song Generation Tutorials: ACE-Step, LeVo and More](https://furkangozukara.com/playlists/music-and-song-generation-ai-models/): Make full songs with vocals and lyrics using local AI music generators on your own PC.
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ACE-Step 1.5 XL Premium: Music & Song Generator With 1-Click Install](https://www.patreon.com/posts/157675060)**: ACE-Step 1.5 XL Premium generates full songs locally with the Turbo, SFT and Base models; the V8 INT8 update makes SFT and Base songs up to 1.9x faster. ([guide](https://furkangozukara.com/apps/ace-step-1-5-xl-premium-music-song-generator-with-1-click-install/))
+- **[LeVo Song Generator: 1-Click Local Music App With Batch Features](https://www.patreon.com/posts/135592123)**: SECourses LeVo Song Generator makes full songs locally at almost Suno AI Music level; with Int8 a 180-second song needs as low as 12 GB VRAM. ([guide](https://furkangozukara.com/apps/levo-song-generator-1-click-local-music-app-with-batch-features/))
+- **[MMAudio 1-Click Installers: Generate Audio for Any Video](https://www.patreon.com/posts/117990364)**: MMAudio generates matching sound for any video, amazing for AI generated videos and games; V12 uses CUDA 12.9, Torch 2.8 and Flash Attention. ([guide](https://furkangozukara.com/apps/mmaudio-1-click-installers-generate-audio-for-any-video/))
+
+## ❓ Questions and answers
+
+**How do I install MusicGen on Windows?**
+
+Download the installer from the [AudioCraft post on Patreon](https://www.patreon.com/posts/84334460) and follow the video tutorial above.
+
+**Is there a newer local music generator?**
+
+Yes. [ACE-Step 1.5 XL Premium](https://www.patreon.com/posts/157675060) generates full songs on your own GPU and is the app SECourses maintains today.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # AudioCraft
 ![docs badge](https://github.com/facebookresearch/audiocraft/workflows/audiocraft_docs/badge.svg)
 ![linter badge](https://github.com/facebookresearch/audiocraft/workflows/audiocraft_linter/badge.svg)
